@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation - PayNext Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="nav-body">
+    <!-- Navigation Menu -->
+    <nav class="nav-menu">
+        <ul>
+            <!-- Home Link -->
+            <li>
+                <a href="home.html" target="rightFrame" class="nav-link" onclick="setActive(this)">
+                    <span class="nav-icon">🏠</span> Home
+                </a>
+            </li>
+            
+            <!-- Login Link -->
+            <li>
+                <a href="login.html" target="rightFrame" class="nav-link" onclick="setActive(this)">
+                    <span class="nav-icon">🔐</span> Login
+                </a>
+            </li>
+            
+            <!-- Registration Link -->
+            <li>
+                <a href="register.html" target="rightFrame" class="nav-link" onclick="setActive(this)">
+                    <span class="nav-icon">📝</span> Registration
+                </a>
+            </li>
+            
+            <!-- Forgot Password Link -->
+            <li>
+                <a href="forgot.html" target="rightFrame" class="nav-link" onclick="setActive(this)">
+                    <span class="nav-icon">🔑</span> Forgot Password
+                </a>
+            </li>
+            
+            <!-- Contact Us Link -->
+            <li>
+                <a href="contact.html" target="rightFrame" class="nav-link" onclick="setActive(this)">
+                    <span class="nav-icon">📧</span> Contact Us
+                </a>
+            </li>
+        </ul>
+    </nav>
+    
+    <script>
+        // Function to highlight active navigation link
+        function setActive(element) {
+            // Remove active class from all links
+            const links = document.querySelectorAll('.nav-link');
+            links.forEach(link => link.classList.remove('active'));
+            
+            // Add active class to clicked link
+            element.classList.add('active');
+            
+            // Save active link to localStorage
+            localStorage.setItem('activeNav', element.getAttribute('href'));
+        }
+        
+        // Restore active link on page load
+        window.addEventListener('load', function() {
+            const activeLink = localStorage.getItem('activeNav');
+            if (activeLink) {
+                const link = document.querySelector(`a[href="${activeLink}"]`);
+                if (link) {
+                    link.classList.add('active');
+                }
+            } else {
+                // Set Home as default active
+                document.querySelector('a[href="home.html"]').classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>

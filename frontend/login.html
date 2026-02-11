@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PayNext Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content-container">
+        <div class="form-container">
+            <h2>Login to Your Account</h2>
+            
+            <!-- Login Form -->
+            <form id="loginForm" onsubmit="validateLoginForm(event)">
+                <!-- Username Field -->
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        placeholder="Enter your username"
+                        required
+                    >
+                </div>
+                
+                <!-- Password Field -->
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">Login</button>
+                </div>
+            </form>
+            
+            <!-- Links Below Form -->
+            <div class="form-links">
+                <p>
+                    <a href="forgot.html" class="link" onclick="navigateToPage('forgot.html'); return false;">Forgot Password?</a>
+                </p>
+                <p>
+                    Don't have an account? 
+                    <a href="register.html" class="link" onclick="navigateToPage('register.html'); return false;">Sign Up / Register</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

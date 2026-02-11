@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password - PayNext Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content-container">
+        <div class="form-container">
+            <h2>Reset Your Password</h2>
+            <p class="form-subtitle">Enter your email address to receive a password reset link</p>
+            
+            <!-- Forgot Password Form -->
+            <form id="forgotPasswordForm" onsubmit="validateForgotPasswordForm(event)">
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="forgot-email">Email Address:</label>
+                    <input 
+                        type="email" 
+                        id="forgot-email" 
+                        name="email" 
+                        placeholder="Enter your registered email"
+                        required
+                    >
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">Send Reset Link</button>
+                </div>
+            </form>
+            
+            <!-- Links Below Form -->
+            <div class="form-links">
+                <p>
+                    Remember your password? 
+                    <a href="login.html" class="link" onclick="navigateToPage('login.html'); return false;">Back to Login</a>
+                </p>
+                <p>
+                    Don't have an account? 
+                    <a href="register.html" class="link" onclick="navigateToPage('register.html'); return false;">Register here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

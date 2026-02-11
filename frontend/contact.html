@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - PayNext Careers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content-container">
+        <div class="form-container">
+            <h2>Contact Us</h2>
+            <p class="form-subtitle">We'd love to hear from you. Send us a message!</p>
+            
+            <!-- Contact Form -->
+            <form id="contactForm" onsubmit="validateContactForm(event)">
+                <!-- Name Field -->
+                <div class="form-group">
+                    <label for="contact-name">Name:</label>
+                    <input 
+                        type="text" 
+                        id="contact-name" 
+                        name="name" 
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+                
+                <!-- Email Field -->
+                <div class="form-group">
+                    <label for="contact-email">Email:</label>
+                    <input 
+                        type="email" 
+                        id="contact-email" 
+                        name="email" 
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+                
+                <!-- Message Field -->
+                <div class="form-group">
+                    <label for="contact-message">Message:</label>
+                    <textarea 
+                        id="contact-message" 
+                        name="message" 
+                        placeholder="Enter your message"
+                        rows="6"
+                        required
+                    ></textarea>
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </div>
+            </form>
+            
+            <!-- Additional Contact Info -->
+            <div class="contact-info">
+                <h3>Other Ways to Reach Us</h3>
+                <p><strong>Email:</strong> careers@paynext.com</p>
+                <p><strong>Phone:</strong> 1-800-PAY-NEXT (1-800-729-6398)</p>
+                <p><strong>Address:</strong> PayNext Inc., 123 Innovation Drive, San Francisco, CA 94105</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
